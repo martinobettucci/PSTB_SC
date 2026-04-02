@@ -1,0 +1,16 @@
+{
+  "name": "pstb_sc",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "demo": "node scripts/run-demo.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "xrpl": "^4.6.0"
+  }
+}
