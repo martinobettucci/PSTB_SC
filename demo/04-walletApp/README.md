@@ -1,35 +1,39 @@
 # 04-walletApp
 
-Demo XRPL wallet (import/generation + send/receive XRP) with WalletConnect Wallet SDK integration.
+XRPL web wallet for PSTB with:
 
-## Installation
+- wallet import and faucet-backed wallet generation
+- endpoint selection for Testnet, Devnet, Mainnet, or a custom WebSocket server
+- dedicated feature tabs for payments, trust lines, DEX, AMM, escrow, checks, NFTs, DID, payment channels, and account management
+- WalletConnect wallet mode
+- a transaction studio with templates covering the XRPL transaction reference
+- an API explorer covering the XRPL public HTTP / WebSocket API methods
+
+The advanced coverage is based on the XRPL docs pages for:
+
+- `https://xrpl.org/docs/references/protocol/transactions/types`
+- `https://xrpl.org/docs/references/http-websocket-apis/public-api-methods`
+
+## Install
 
 ```bash
 cd demo/04-walletApp
 npm install
 ```
 
-Packages added from WalletConnect docs:
+## Environment
 
-```bash
-npm install @reown/walletkit @walletconnect/utils @walletconnect/core
-```
-
-## Environment variable
-
-Create a local env file and set your WalletConnect Cloud Project ID:
+WalletConnect needs a project id:
 
 ```bash
 cp .env.example .env
 ```
 
-Then edit `.env` and set:
+Then set:
 
 ```bash
 VITE_WALLETCONNECT_PROJECT_ID=YOUR_REAL_PROJECT_ID
 ```
-
-Get the Project ID from: https://dashboard.walletconnect.com
 
 ## Run
 
@@ -37,9 +41,9 @@ Get the Project ID from: https://dashboard.walletconnect.com
 npm run dev
 ```
 
-## WalletConnect usage in the UI
+## Verification
 
-- Paste a `wc:...` URI into the WalletConnect section and click `Pair URI`.
-- Or open the wallet with `?uri=wc:...` in the URL to auto-pair.
-- Approve/reject proposals in the wallet panel.
-- Active sessions can be disconnected from the same panel.
+```bash
+npm run build
+npm run lint
+```
