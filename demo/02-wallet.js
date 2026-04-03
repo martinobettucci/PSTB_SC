@@ -7,9 +7,7 @@ client.on("connected", () => {
   console.log("Connected to Testnet");
 
   // Create a new wallet
-  walletTestNet = xrpl.Wallet.generate();
-  console.log("New Wallet Address:", walletTestNet.classicAddress);
-  console.log("New Wallet Secret:", walletTestNet.seed);
+  //walletTestNet = xrpl.Wallet.generate();
 });
 
 client.on("disconnected", () => {
@@ -23,6 +21,13 @@ client.on("error", (error) => {
 async function main() {
   try {
     await client.connect();
+
+    // Fund the new wallet using the Testnet faucet
+    walletTestNet = (await client.fundWallet()).wallet;
+
+    console.log("New Wallet Address:", walletTestNet.classicAddress);
+    console.log("New Wallet Secret:", walletTestNet.seed);
+    
   } finally {
     if (client.isConnected()) {
       await client.disconnect();

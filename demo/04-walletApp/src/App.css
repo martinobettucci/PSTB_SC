@@ -1,0 +1,128 @@
+.app {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 40px 20px 64px;
+  font-family: Arial, sans-serif;
+  color: #1c1c1c;
+}
+
+h1 {
+  margin: 0 0 8px;
+}
+
+.subtitle {
+  margin: 0 0 24px;
+  color: #555;
+}
+
+.panel {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  background: #fff;
+}
+
+.panel h2 {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+}
+
+.stack {
+  display: grid;
+  gap: 12px;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.95rem;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+}
+
+button {
+  padding: 10px 14px;
+  border: 1px solid #111;
+  border-radius: 6px;
+  background: #111;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #333;
+}
+
+.status {
+  color: #0b57d0;
+}
+
+.error {
+  color: #b42318;
+  white-space: pre-wrap;
+}
+
+.result p {
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+
+.subtitle-small {
+  margin: 0 0 10px;
+  color: #555;
+}
+
+.tx-result {
+  margin: 12px 0 0;
+  color: #0b57d0;
+  overflow-wrap: anywhere;
+}
+
+.payment-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.payment-list li {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  background: #fafafa;
+}
+
+.payment-list p {
+  margin: 5px 0;
+  overflow-wrap: anywhere;
+}
+
+.wc-block {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #e3e3e3;
+}
+
+.wc-block h3 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+}
+
+@media (max-width: 680px) {
+  .row {
+    flex-direction: column;
+  }
+}
